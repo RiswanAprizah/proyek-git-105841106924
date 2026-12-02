@@ -1,10 +1,16 @@
 # Changelog
 
-## [Belum dirilis]
+## [1.0.0] - 2026-12-02
 
-- Menyiapkan dokumentasi proyek.
-- Menambahkan menu utama kalkulator.
-- Menambahkan operasi tambah, kurang, kali, bagi, dan modulus.
-- Menambahkan validasi input angka dan penanganan pembagi nol.
-- Menambahkan riwayat perhitungan.
-- Melengkapi panduan penggunaan di README.
+### Ditambahkan
+
+- Menu utama kalkulator interaktif di terminal (#10).
+- Operasi tambah, kurang, dan kali (#11).
+- Operasi bagi dan modulus dengan penanganan pembagi nol (#12).
+- Validasi input angka dengan contoh format (#13).
+- Riwayat perhitungan yang ditampilkan saat keluar (#14).
+- Panduan penggunaan, identitas, dan pengujian cepat di README (#15).
+
+### Diubah
+
+- Judul menu menampilkan versi dan konteks praktikum (#16, #17).
