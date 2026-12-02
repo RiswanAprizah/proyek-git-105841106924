@@ -36,7 +36,7 @@ def baca_bilangan(label):
         try:
             return float(input(label))
         except ValueError:
-            print("Input harus berupa angka. Coba lagi.")
+            print("Input harus berupa angka (contoh: 12 atau 3.5). Coba lagi.")
 
 
 def tampilkan_menu():
