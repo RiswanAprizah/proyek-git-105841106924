@@ -1,3 +1,22 @@
+def tambah(a, b):
+    return a + b
+
+
+def kurang(a, b):
+    return a - b
+
+
+def kali(a, b):
+    return a * b
+
+
+OPERASI = {
+    "1": ("+", tambah),
+    "2": ("-", kurang),
+    "3": ("x", kali),
+}
+
+
 def tampilkan_menu():
     print("\n=== KALKULATOR INTERAKTIF ===")
     print("1. Tambah")
@@ -13,10 +32,15 @@ def main():
         if pilihan == "0":
             print("Sampai jumpa!")
             return
-        if pilihan in ("1", "2", "3"):
-            print("Operasi belum tersedia.")
-        else:
+        if pilihan not in OPERASI:
             print("Pilihan tidak dikenal.")
+            continue
+
+        a = float(input("Bilangan pertama: "))
+        b = float(input("Bilangan kedua: "))
+        simbol, fungsi = OPERASI[pilihan]
+        hasil = fungsi(a, b)
+        print(f"{a:g} {simbol} {b:g} = {hasil:g}")
 
 
 if __name__ == "__main__":
