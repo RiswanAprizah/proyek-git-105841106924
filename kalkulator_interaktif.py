@@ -31,6 +31,14 @@ OPERASI = {
 }
 
 
+def baca_bilangan(label):
+    while True:
+        try:
+            return float(input(label))
+        except ValueError:
+            print("Input harus berupa angka. Coba lagi.")
+
+
 def tampilkan_menu():
     print("\n=== KALKULATOR INTERAKTIF ===")
     print("1. Tambah")
@@ -52,8 +60,8 @@ def main():
             print("Pilihan tidak dikenal.")
             continue
 
-        a = float(input("Bilangan pertama: "))
-        b = float(input("Bilangan kedua: "))
+        a = baca_bilangan("Bilangan pertama: ")
+        b = baca_bilangan("Bilangan kedua: ")
         simbol, fungsi = OPERASI[pilihan]
         try:
             hasil = fungsi(a, b)
