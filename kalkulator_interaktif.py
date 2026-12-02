@@ -18,7 +18,7 @@ def bagi(a, b):
 
 def modulus(a, b):
     if b == 0:
-        raise ValueError("Pembagi tidak boleh nol.")
+        raise ValueError("Pembagi modulus tidak boleh nol.")
     return a % b
 
 
