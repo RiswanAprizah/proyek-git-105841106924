@@ -40,7 +40,7 @@ def baca_bilangan(label):
 
 
 def tampilkan_menu():
-    print("\n=== KALKULATOR INTERAKTIF ===")
+    print("\n=== KALKULATOR INTERAKTIF V1.0 ===")
     print("1. Tambah")
     print("2. Kurang")
     print("3. Kali")
