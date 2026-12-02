@@ -50,10 +50,16 @@ def tampilkan_menu():
 
 
 def main():
+    riwayat = []
     while True:
         tampilkan_menu()
         pilihan = input("Pilih operasi: ").strip()
         if pilihan == "0":
+            print("\nRiwayat perhitungan:")
+            if riwayat:
+                print("\n".join(riwayat))
+            else:
+                print("(kosong)")
             print("Sampai jumpa!")
             return
         if pilihan not in OPERASI:
@@ -65,7 +71,9 @@ def main():
         simbol, fungsi = OPERASI[pilihan]
         try:
             hasil = fungsi(a, b)
-            print(f"{a:g} {simbol} {b:g} = {hasil:g}")
+            catatan = f"{a:g} {simbol} {b:g} = {hasil:g}"
+            riwayat.append(catatan)
+            print(catatan)
         except ValueError as error:
             print(f"Error: {error}")
 
