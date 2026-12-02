@@ -10,10 +10,24 @@ def kali(a, b):
     return a * b
 
 
+def bagi(a, b):
+    if b == 0:
+        raise ValueError("Pembagi tidak boleh nol.")
+    return a / b
+
+
+def modulus(a, b):
+    if b == 0:
+        raise ValueError("Pembagi tidak boleh nol.")
+    return a % b
+
+
 OPERASI = {
     "1": ("+", tambah),
     "2": ("-", kurang),
     "3": ("x", kali),
+    "4": (":", bagi),
+    "5": ("%", modulus),
 }
 
 
@@ -22,6 +36,8 @@ def tampilkan_menu():
     print("1. Tambah")
     print("2. Kurang")
     print("3. Kali")
+    print("4. Bagi")
+    print("5. Modulus")
     print("0. Keluar")
 
 
@@ -39,8 +55,11 @@ def main():
         a = float(input("Bilangan pertama: "))
         b = float(input("Bilangan kedua: "))
         simbol, fungsi = OPERASI[pilihan]
-        hasil = fungsi(a, b)
-        print(f"{a:g} {simbol} {b:g} = {hasil:g}")
+        try:
+            hasil = fungsi(a, b)
+            print(f"{a:g} {simbol} {b:g} = {hasil:g}")
+        except ValueError as error:
+            print(f"Error: {error}")
 
 
 if __name__ == "__main__":
